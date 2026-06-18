@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables & Credentials
+.env
+.env.*
+secrets.toml
+credentials.json
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Models
+models/
+*.pkl
+*.h5
+*.model
+
+# OS generated files
+.DS_Store
+Thumbs.db
